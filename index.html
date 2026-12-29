@@ -76,13 +76,13 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#89827b;font-size:1
 <footer><div class="wrap foot"><span>© <span id="year"></span> Good Day Studio</span><span>Made for your everyday moments ✦</span></div></footer>
 <script>
 /* Add your real payment/Print-on-Demand checkout URL here before publishing. */
-const CHECKOUT_URL = "https://aloneboy0001.github.io/good-day-phone-case/thank-you.html";
+const CHECKOUT_URL = "https://github.com/aloneboy0001/good-day-phone-case/blob/main/thank-you.html";
 document.getElementById("year").textContent = new Date().getFullYear();
 document.getElementById("orderForm").addEventListener("submit", function(e){
   e.preventDefault();
   const order = {product:"Good Day iPhone Case", device:document.getElementById("device").value, email:document.getElementById("email").value, createdAt:new Date().toISOString()};
   try{localStorage.setItem("goodDayOrder",JSON.stringify(order));}catch(err){}
-  if(!CHECKOUT_URL || CHECKOUT_URL === "https://aloneboy0001.github.io/good-day-phone-case/thank-you.html"){
+  if(!CHECKOUT_URL || CHECKOUT_URL === "https://github.com/aloneboy0001/good-day-phone-case/blob/main/thank-you.html"){
     alert("Add your Print-on-Demand store or payment checkout URL in the CHECKOUT_URL setting inside this file.");
     return;
   }
