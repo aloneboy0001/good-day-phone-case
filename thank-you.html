@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thank You — Good Day Studio</title>
+
+<style>
+
+:root {
+    --bg:#080808;
+    --ink:#f8f5f0;
+    --muted:#aaa39b;
+    --pink:#f5b6aa;
+    --gold:#f3d78b;
+    --line:#302b27;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+body {
+
+    margin:0;
+
+    min-height:100vh;
+
+    background:
+    radial-gradient(
+        ellipse at 50% 0%,
+        #211a18 0%,
+        #080808 55%
+    );
+
+    color:var(--ink);
+
+    font-family:Arial,Helvetica,sans-serif;
+
+    display:grid;
+
+    place-items:center;
+
+    padding:24px;
+
+}
+
+.card {
+
+    width:min(560px,100%);
+
+    text-align:center;
+
+    border:1px solid var(--line);
+
+    background:rgba(17,16,15,.94);
+
+    padding:48px 34px;
+
+    border-radius:12px;
+
+    box-shadow:0 25px 90px #0008;
+
+}
+
+.spark {
+
+    font-size:42px;
+
+    color:var(--gold);
+
+}
+
+.eyebrow {
+
+    font-size:10px;
+
+    letter-spacing:3px;
+
+    color:var(--gold);
+
+    text-transform:uppercase;
+
+    margin-top:12px;
+
+}
+
+h1 {
+
+    font:clamp(38px,8vw,58px)/1.08 Georgia,serif;
+
+    font-weight:400;
+
+    margin:18px 0;
+
+}
+
+h1 em {
+
+    color:var(--pink);
+
+}
+
+.lead {
+
+    color:#c4bcb4;
+
+    line-height:1.7;
+
+    font-size:14px;
+
+}
+
+.summary {
+
+    margin:28px 0;
+
+    text-align:left;
+
+    border-top:1px solid var(--line);
+
+    border-bottom:1px solid var(--line);
+
+    padding:18px 0;
+
+}
+
+.row {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    padding:8px 0;
+
+    font-size:12px;
+
+}
+
+.row span:first-child {
+
+    color:var(--muted);
+
+}
+
+.row span:last-child {
+
+    text-align:right;
+
+    overflow-wrap:anywhere;
+
+}
+
+.note {
+
+    font-size:11px;
+
+    color:#928a82;
+
+    line-height:1.6;
+
+}
+
+.btn {
+
+    display:inline-block;
+
+    background:var(--pink);
+
+    color:#17100f;
+
+    padding:14px 24px;
+
+    border-radius:3px;
+
+    font-weight:bold;
+
+    font-size:11px;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+
+    margin-top:18px;
+
+    text-decoration:none;
+
+}
+
+.btn:hover {
+
+    filter:brightness(1.08);
+
+}
+
+.brand {
+
+    font:18px Georgia,serif;
+
+    letter-spacing:2px;
+
+    margin-top:32px;
+
+    color:#c9c0b7;
+
+}
+
+.brand b {
+
+    color:var(--pink);
+
+}
+
+@media(max-width:420px) {
+
+    .card {
+
+        padding:38px 22px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main class="card">
+
+    <div class="spark">
+        ✧ ✦ ✧
+    </div>
+
+    <div class="eyebrow">
+        Order journey update
+    </div>
+
+    <h1>
+        Thank you for<br>
+        <em>choosing Good Day.</em>
+    </h1>
+
+    <p class="lead">
+        We're so happy you found a little sparkle
+        for your everyday. Your order information
+        has been received on this page.
+    </p>
+
+
+    <!-- ORDER INFORMATION -->
+
+    <section class="summary" aria-label="Order information">
+
+        <div class="row">
+
+            <span>Product</span>
+
+            <span id="product">
+                Good Day iPhone Case
+            </span>
+
+        </div>
+
+        <div class="row">
+
+            <span>Device</span>
+
+            <span id="device">
+                iPhone Air
+            </span>
+
+        </div>
+
+        <div class="row">
+
+            <span>Email</span>
+
+            <span id="email">
+                Not provided
+            </span>
+
+        </div>
+
+        <div class="row">
+
+            <span>Reference</span>
+
+            <span id="reference">
+                Loading...
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <p class="note">
+
+        This page confirms form submission only.
+        It does not confirm payment or an actual
+        purchase. Your payment and shipping
+        confirmation must come from your store
+        or payment provider.
+
+    </p>
+
+
+    <!-- BACK TO STORE -->
+
+    <a class="btn" href="index.html">
+        Back to the store
+    </a>
+
+
+    <div class="brand">
+        GOOD<b>DAY</b> STUDIO
+    </div>
+
+</main>
+
+
+<script>
+
+/* LOAD SAVED ORDER INFORMATION */
+
+try {
+
+    const order = JSON.parse(
+
+        localStorage.getItem("goodDayOrder") || "null"
+
+    );
+
+
+    if(order) {
+
+        document.getElementById("product").textContent =
+            order.product || "Good Day iPhone Case";
+
+
+        document.getElementById("device").textContent =
+            order.device || "iPhone Air";
+
+
+        document.getElementById("email").textContent =
+            order.email || "Not provided";
+
+
+        document.getElementById("reference").textContent =
+
+            order.createdAt
+
+            ? new Date(order.createdAt).toLocaleString()
+
+            : "Reference unavailable";
+
+    } else {
+
+        document.getElementById("reference").textContent =
+            "No order information found";
+
+    }
+
+} catch(error) {
+
+    document.getElementById("reference").textContent =
+        "Unable to load order information";
+
+}
+
+</script>
+
+</body>
+
+</html>
