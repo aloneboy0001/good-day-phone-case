@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Meet the Good Day iPhone Air Case: a dreamy black design with soft pastel stars and elegant handwritten lettering.">
+
+<title>Good Day — iPhone Air Case</title>
+
+<style>
+
+:root {
+    --bg:#080808;
+    --panel:#111;
+    --ink:#f8f5f0;
+    --muted:#aaa39b;
+    --pink:#f5b6aa;
+    --gold:#f3d78b;
+    --sage:#c4cbb2;
+    --line:#292725;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+}
+
+body {
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:Arial,Helvetica,sans-serif;
+    line-height:1.55;
+}
+
+a {
+    color:inherit;
+    text-decoration:none;
+}
+
+button,input,select {
+    font:inherit;
+}
+
+.wrap {
+    width:min(1120px,92%);
+    margin:auto;
+}
+
+/* HEADER */
+
+header {
+    height:76px;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.brand {
+    font-family:Georgia,serif;
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+.brand span {
+    color:var(--pink);
+}
+
+.nav {
+    display:flex;
+    gap:25px;
+    color:#d2ccc5;
+    font-size:13px;
+}
+
+/* HERO */
+
+.hero {
+    display:grid;
+    grid-template-columns:1.02fr .98fr;
+    gap:70px;
+    align-items:center;
+    padding:62px 0 75px;
+}
+
+.visual {
+    background:#000;
+    border:1px solid #24211f;
+    border-radius:22px;
+    overflow:hidden;
+    min-height:580px;
+    display:grid;
+    place-items:center;
+    position:relative;
+}
+
+.badge {
+    position:absolute;
+    top:18px;
+    left:18px;
+    background:#f4e4c7;
+    color:#17120f;
+    border-radius:30px;
+    padding:7px 13px;
+    font-size:10px;
+    letter-spacing:1.3px;
+    text-transform:uppercase;
+}
+
+.eyebrow {
+    color:var(--gold);
+    font-size:11px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+.copy h1 {
+    font:clamp(42px,6vw,70px)/1.02 Georgia,serif;
+    font-weight:400;
+    margin:16px 0;
+}
+
+.copy h1 em {
+    color:var(--pink);
+}
+
+.sub {
+    color:#c3bcb4;
+    max-width:470px;
+    font-size:16px;
+}
+
+.price {
+    font:30px Georgia,serif;
+    margin:25px 0 5px;
+}
+
+.price small {
+    font:12px Arial;
+    color:var(--muted);
+    margin-left:8px;
+}
+
+.model {
+    color:var(--muted);
+    font-size:12px;
+    margin-bottom:24px;
+}
+
+.actions {
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.btn {
+    border:1px solid var(--pink);
+    background:var(--pink);
+    color:#17100f;
+    padding:15px 24px;
+    border-radius:3px;
+    font-weight:700;
+    letter-spacing:1px;
+    font-size:11px;
+    text-transform:uppercase;
+    cursor:pointer;
+}
+
+.btn.secondary {
+    background:transparent;
+    color:var(--ink);
+    border-color:#5a514b;
+}
+
+.btn:hover {
+    filter:brightness(1.08);
+}
+
+.trust {
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+    color:#aaa39b;
+    font-size:11px;
+    margin-top:22px;
+}
+
+.trust span:before {
+    content:"✦";
+    color:var(--gold);
+    margin-right:7px;
+}
+
+/* SECTIONS */
+
+.section {
+    padding:72px 0;
+    border-top:1px solid var(--line);
+}
+
+.section h2 {
+    font:clamp(30px,4vw,43px) Georgia,serif;
+    font-weight:400;
+    margin:8px 0 14px;
+}
+
+.intro {
+    color:var(--muted);
+    max-width:620px;
+}
+
+.features {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-top:30px;
+}
+
+.card {
+    background:var(--panel);
+    border:1px solid var(--line);
+    padding:25px;
+    border-radius:8px;
+}
+
+.icon {
+    font-size:24px;
+    color:var(--gold);
+}
+
+.card h3 {
+    font:20px Georgia,serif;
+    font-weight:400;
+}
+
+.card p {
+    font-size:13px;
+    color:var(--muted);
+    margin-bottom:0;
+}
+
+/* STORY */
+
+.story {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.swatches {
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.swatches i {
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    display:block;
+}
+
+.swatches i:nth-child(1) {
+    background:var(--pink);
+}
+
+.swatches i:nth-child(2) {
+    background:var(--gold);
+}
+
+.swatches i:nth-child(3) {
+    background:var(--sage);
+}
+
+.quote {
+    font:italic 27px/1.4 Georgia,serif;
+    color:#eee1d4;
+    border-left:2px solid var(--pink);
+    padding-left:25px;
+}
+
+/* FAQ */
+
+.faq {
+    max-width:760px;
+    margin-top:25px;
+}
+
+.faq details {
+    border-bottom:1px solid var(--line);
+    padding:18px 0;
+}
+
+.faq summary {
+    cursor:pointer;
+    font-size:14px;
+}
+
+.faq p {
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* ORDER FORM */
+
+.buybox {
+    background:#12100f;
+    border:1px solid #342d28;
+    padding:32px;
+    border-radius:10px;
+    max-width:680px;
+    margin:30px auto 0;
+}
+
+.buybox label {
+    display:block;
+    color:#cfc6bd;
+    font-size:12px;
+    margin:13px 0 7px;
+}
+
+.buybox input,
+.buybox select {
+    width:100%;
+    background:#080808;
+    border:1px solid #3b3530;
+    color:white;
+    padding:13px;
+    border-radius:3px;
+}
+
+.buybox .btn {
+    width:100%;
+    margin-top:18px;
+}
+
+.buybox .btn:disabled {
+    opacity:.6;
+    cursor:wait;
+}
+
+.fine {
+    font-size:11px;
+    color:#8f8880;
+    margin-top:12px;
+    text-align:center;
+}
+
+/* FOOTER */
+
+footer {
+    border-top:1px solid var(--line);
+    padding:28px 0;
+    color:#89827b;
+    font-size:11px;
+}
+
+.foot {
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+/* MOBILE */
+
+@media(max-width:760px) {
+
+    .nav {
+        gap:12px;
+    }
+
+    .hero {
+        grid-template-columns:1fr;
+        gap:32px;
+        padding:30px 0 55px;
+    }
+
+    .visual {
+        min-height:300px;
+    }
+
+    .copy h1 {
+        font-size:50px;
+    }
+
+    .features {
+        grid-template-columns:1fr;
+    }
+
+    .story {
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+    .section {
+        padding:55px 0;
+    }
+
+}
+
+@media(max-width:420px) {
+
+    .nav a:nth-child(2) {
+        display:none;
+    }
+
+    .brand {
+        font-size:18px;
+    }
+
+    .copy h1 {
+        font-size:43px;
+    }
+
+    .visual {
+        border-radius:12px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="wrap">
+
+    <a class="brand" href="#">GOOD<span>DAY</span> STUDIO</a>
+
+    <nav class="nav">
+        <a href="#details">The design</a>
+        <a href="#faq">FAQs</a>
+        <a href="#order">Order</a>
+    </nav>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero wrap">
+
+    <div class="visual">
+
+        <span class="badge">A little everyday magic</span>
+
+    </div>
+
+    <div class="copy">
+
+        <div class="eyebrow">
+            A little sparkle for every day
+        </div>
+
+        <h1>
+            Make it a<br>
+            <em>Good Day.</em>
+        </h1>
+
+        <p class="sub">
+            A dreamy black canvas, delicate pastel stars
+            and handwritten charm. Give your iPhone a
+            look that feels like you.
+        </p>
+
+        <div class="price" id="price">
+            Price shown at checkout
+        </div>
+
+        <div class="model">
+            Made for iPhone Air · Select the correct device model when ordering
+        </div>
+
+        <div class="actions">
+
+            <a class="btn" href="#order">
+                Choose yours
+            </a>
+
+            <a class="btn secondary" href="#details">
+                Explore the design
+            </a>
+
+        </div>
+
+        <div class="trust">
+            <span>Made to order</span>
+            <span>Designed to stand out</span>
+            <span>Gift-worthy style</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DETAILS -->
+
+<section class="section" id="details">
+
+<div class="wrap">
+
+    <div class="eyebrow">The details</div>
+
+    <h2>Minimal look. Magical details.</h2>
+
+    <p class="intro">
+        The Good Day artwork pairs a deep black background
+        with scattered pastel sparkles and a graceful
+        handwritten message. It's a subtle statement
+        with a little personality.
+    </p>
+
+    <div class="features">
+
+        <article class="card">
+            <div class="icon">✧</div>
+            <h3>Pastel star details</h3>
+            <p>
+                Soft pink, warm gold, peach and sage-toned
+                stars create a dreamy celestial feel.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="icon">✍</div>
+            <h3>Handwritten charm</h3>
+            <p>
+                The "Good Day" lettering adds a personal,
+                uplifting touch to the design.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="icon">◐</div>
+            <h3>Timeless black base</h3>
+            <p>
+                A clean black backdrop makes the delicate
+                colours pop without feeling busy.
+            </p>
+        </article>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- STORY -->
+
+<section class="section">
+
+<div class="wrap story">
+
+    <div>
+
+        <div class="eyebrow">
+            Your everyday aesthetic
+        </div>
+
+        <h2>A small detail that says a lot.</h2>
+
+        <p class="intro">
+            Whether it's part of your daily outfit or a
+            thoughtful gift, this design brings a little
+            joy to something you carry everywhere.
+        </p>
+
+        <div class="swatches">
+            <i></i>
+            <i></i>
+            <i></i>
+        </div>
+
+    </div>
+
+    <div class="quote">
+        "Some days deserve a little extra sparkle."
+    </div>
+
+</div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="section" id="faq">
+
+<div class="wrap">
+
+    <div class="eyebrow">Good to know</div>
+
+    <h2>Frequently asked questions</h2>
+
+    <div class="faq">
+
+        <details>
+            <summary>
+                Which phone model is this listing for?
+            </summary>
+
+            <p>
+                This page is set up for iPhone Air.
+                Please double-check that your selected
+                device matches your phone before checkout.
+            </p>
+        </details>
+
+        <details>
+            <summary>
+                What does the case look like?
+            </summary>
+
+            <p>
+                It features a black background, pastel-coloured
+                sparkling stars and the handwritten words
+                "Good Day".
+            </p>
+        </details>
+
+        <details>
+            <summary>
+                Does this page include shipping and delivery estimates?
+            </summary>
+
+            <p>
+                Shipping availability, delivery estimates
+                and any applicable charges are confirmed
+                by the store or checkout provider.
+            </p>
+        </details>
+
+        <details>
+            <summary>
+                What about protection and materials?
+            </summary>
+
+            <p>
+                Case material, fit, protection level and print
+                specifications depend on the exact product
+                variant supplied by your print-on-demand provider.
+            </p>
+        </details>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- ORDER -->
+
+<section class="section" id="order">
+
+<div class="wrap" style="text-align:center">
+
+    <div class="eyebrow">
+        Your new everyday favourite
+    </div>
+
+    <h2>Ready for a Good Day?</h2>
+
+    <p class="intro" style="margin:auto">
+        Choose your iPhone Air case and continue.
+    </p>
+
+    <form class="buybox" id="orderForm">
+
+        <label for="device">
+            Device model
+        </label>
+
+        <select id="device" required>
+            <option value="iPhone Air">
+                iPhone Air
+            </option>
+        </select>
+
+        <label for="email">
+            Email (optional, for your order reference)
+        </label>
+
+        <input
+            id="email"
+            type="email"
+            placeholder="you@example.com"
+        >
+
+        <button class="btn" id="submitBtn" type="submit">
+            Continue
+        </button>
+
+        <p class="fine">
+            Your details will be saved for the thank-you page.
+        </p>
+
+    </form>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<div class="wrap foot">
+
+    <span>
+        © <span id="year"></span> Good Day Studio
+    </span>
+
+    <span>
+        Made for your everyday moments ✦
+    </span>
+
+</div>
+
+</footer>
+
+<script>
+
+/* CURRENT YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* FORM SUBMISSION */
+
+const orderForm = document.getElementById("orderForm");
+
+const submitBtn = document.getElementById("submitBtn");
+
+
+orderForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const device = document.getElementById("device").value;
+
+    const email = document.getElementById("email").value.trim();
+
+    const order = {
+
+        product: "Good Day iPhone Case",
+
+        device: device,
+
+        email: email,
+
+        createdAt: new Date().toISOString()
+
+    };
+
+
+    /* SAVE ORDER INFORMATION */
+
+    try {
+
+        localStorage.setItem(
+            "goodDayOrder",
+            JSON.stringify(order)
+        );
+
+    } catch(error) {
+
+        alert("Unable to save your order information. Please enable browser storage.");
+
+        return;
+
+    }
+
+
+    /* PREVENT MULTIPLE SUBMISSIONS */
+
+    submitBtn.disabled = true;
+
+    submitBtn.textContent = "Please wait...";
+
+
+    /* REDIRECT TO THANK YOU PAGE */
+
+    window.location.href = "thank-you.html";
+
+});
+
+</script>
+
+</body>
+</html>
