@@ -82,7 +82,7 @@ document.getElementById("orderForm").addEventListener("submit", function(e){
   e.preventDefault();
   const order = {product:"Good Day iPhone Case", device:document.getElementById("device").value, email:document.getElementById("email").value, createdAt:new Date().toISOString()};
   try{localStorage.setItem("goodDayOrder",JSON.stringify(order));}catch(err){}
-  if(!CHECKOUT_URL || CHECKOUT_URL === "ADD_YOUR_CHECKOUT_URL_HERE"){
+  if(!CHECKOUT_URL || CHECKOUT_URL === "https://aloneboy0001.github.io/good-day-phone-case/thank-you.html"){
     alert("Add your Print-on-Demand store or payment checkout URL in the CHECKOUT_URL setting inside this file.");
     return;
   }
